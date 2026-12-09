@@ -19,7 +19,7 @@ app.get("/:id", (req: Request, res: Response) => {
 
   return res.json({
     message: `${id}`,
-           success: true,
+    success: true,
     uptime: process.uptime(),
   });
 });
