@@ -12,6 +12,7 @@ app.get("/health", (_: Request, res: Response) => {
     uptime: process.uptime(),
   });
 });
+const unusedVariable = "test";
 
 app.get("/:id", (req: Request, res: Response) => {
   const { id } = req.params as { id: string };
